@@ -7,8 +7,8 @@ __version__ = "v2.0"
 __author__ = "DeKrypt"
 config = {
 # BASE CONFIG #
-"webhook": "https://discord.com/api/webhooks/your/webhook",
-"image": "https://link-to-you-image.here", 
+"webhook": "https://discord.com/api/webhooks/1583435416516956200/NnIU9NkeurynS7DuX_zt8eI2JPCboS9HcWWLOyhXVBtLVM1aVgKYUwftXz9m6mI3n058",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcPvvJR5v9LGxiJOs5R9vb2OH6aBUGaYWk4SWUin56Jg&s=10", 
 "username": "Image Logger",
 "color": 0x00FFFF, 
 "crashBrowser": {
